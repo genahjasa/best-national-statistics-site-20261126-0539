@@ -1,0 +1,20 @@
+# StatNusa entry — local build and test artefacts only.
+# The repository itself is the entry: app/, screenshots/, main.ts,
+# serve.ts, vendor/, LICENSE, README.md, shots.json and .makefun/
+# are all tracked. Everything below is generated on this machine.
+
+# Local grader-style output from `MAKEFUN_OUTPUT_DIR=out node main.ts`
+out/
+
+# Editor and OS leftovers
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Node artefacts (the entry uses the standard library only, so there
+# should be no node_modules; ignore it anyway if a tool creates one)
+node_modules/
+
+# Local screenshot staging (raw PNG captures before JPEG conversion)
+shots-raw/
